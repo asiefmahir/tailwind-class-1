@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./output.css" />
+		<title>Document</title>
+	</head>
+	<body>
+		<section class="section">
+			<button class="btn">Primary Button</button>
+			<div class="card">
+				<h3 class="card-title">Card Heading</h3>
+				<p class="card-desc">This Card Will Demonstrate Something</p>
+				<button class="btn">Action</button>
+			</div>
+		</section>
+		<section class="p-8 mt-2">
+			<div class="max-w-6xl mx-auto">
+				<div
+					class="flex flex-col md:flex-row md:items-start md:justify-between gap-6"
+				>
+					<div class="card md:basis-[32%]">
+						<h3 class="card-title">Feature A</h3>
+						<p class="card-desc">
+							Flex-only Layout using md:basis for equal columns
+						</p>
+					</div>
+					<div>
+						<div class="card md:basis-[32%] mb-[13px]">
+							<h3 class="card-title">Feature B</h3>
+							<p class="card-desc">
+								Stacks Vertically on small screens
+							</p>
+						</div>
+					</div>
+					<div class="card md:basis-[32%]">
+						<h3 class="card-title">Feature C</h3>
+						<p class="card-desc">
+							Works without grid - just flex & basis
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div
+			class="min-h-screen bg-cover bg-center flex items-center justify-center text-white text-2xl font-bold bg-[url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop')] sm:bg-[url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop')] dark:bg-[url('https://images.unsplash.com/photo-1606787366850-de6330128bfc?q=80&w=1600&auto=format&fit=crop')]"
+		>
+			<div class="bg-black/50 p-6 rounded-xl dark:text-red-300">
+				Responsive + Dark Background
+			</div>
+		</div>
+	</body>
+</html>

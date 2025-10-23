@@ -1,1 +1,54 @@
 @import "tailwindcss";
+
+@theme {
+    --color-primary: #2563eb;
+    --color-secondary: #7c3aed;
+    --color-accent: #f59e0b;
+
+    --radius-card: 1rem;
+    --radius-btn: 2rem;
+
+    --shadow-card: 0 6px 18px rgba(0,0,0, 0.08);
+    --shadow-hover: 0 12px 30px rgba(0,0,0, 0.12);
+
+    --font-sans: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, Poppins, "Helvetica Neue"
+
+}
+
+@layer components {
+    .btn {
+       border-radius: var(--radius-btn);
+       -webkit-border-radius: var(--radius-btn);
+       -moz-border-radius: var(--radius-btn);
+       -ms-border-radius: var(--radius-btn);
+       -o-border-radius: var(--radius-btn);
+       transition: transform .15 ease, box-shadow .15s ease, background-color .15s ease;
+
+       @apply inline-flex items-center justify-center px-4 py-2 text-sm font-medium text-white bg-primary;
+    }
+
+    .section { 
+        @apply p-8 flex flex-col items-center gap-6;
+    }
+    .card {
+        @apply bg-[#db2777] p-6 max-w-sm;
+        border-radius: var(--radius-card);
+        box-shadow: var(--shadow-card);
+        transition: box-shadow .2s ease, transform .18s ease;
+    }
+    .card:hover {
+        box-shadow: var(--shadow-hover);
+        transform: translateY(-4px);
+    }
+    .card-title {
+        @apply text-xl font-semibold text-gray-800 mb-2
+    }
+
+    .card-desc {
+        @apply text-gray-600 text-sm mb-4
+    }
+}
+
+@layer utilities {
+   
+}
